@@ -14,3 +14,9 @@ Open these files in Jupyter. Saved cell outputs and execution metadata have been
 - [05_report_tables_and_figures_10_10](notebooks/05_report_tables_and_figures_10_10.ipynb)
 
 This source selection excludes the original data, credentials and model weights. Some experiments require additional local inputs.
+
+## Running the notebooks
+
+Start with the seed headlines in 00 and review the curated pairs in 01. Use 02 to prepare the three JSONL splits. Check for repeated source headlines across splits before training the LoRA adapter in 03. Compare the base and adapted models on identical held-out headlines in 04. Use 05 for the tables. Teacher generation can incur API costs. Word overlap measures reuse of the source wording and cannot tell whether a headline is funny.
+
+Use a separate environment for this project. Install the main packages with `python -m pip install jupyterlab -r requirements.txt`. Run `python check_example.py` to check `token_overlap_ratio` on small inputs without loading a model or reading the study data. Open the notebooks with `jupyter lab`. Check any installation cells against your hardware before running them.
